@@ -3,7 +3,8 @@
 - [Scripting](https://github.com/IntellectualSites/PlotSquared/wiki/Scripting) 
 #### Installation
 - [Installation](https://github.com/IntellectualSites/PlotSquared/wiki/Installation)  
-###### World Creation  
+###### World Creation
+- [Updating to 1.13](https://github.com/IntellectualSites/PlotSquared/wiki/Updating-from-1.12-to-1.13-)    
 - [Standard Creation](https://github.com/IntellectualSites/PlotSquared/wiki/Installation)  
 ###### Further installation
 - [Road schematics](https://github.com/IntellectualSites/PlotSquared/wiki/Installation#adding-road-schematics)  
@@ -36,4 +37,4 @@
 - [exporting](https://github.com/IntellectualSites/PlotSquared/wiki/Usage:-Schematic-export)  
 ###### Plot 
 - [Tiers](https://github.com/IntellectualSites/PlotSquared/wiki/Plot-Rank-Tiers)  
-- [Flags](https://github.com/IntellectualSites/PlotSquared/wiki/Plot-flags)
+- [Flags](https://github.com/IntellectualSites/PlotSquared/wiki/Plot-flags) / [Flag API](https://github.com/IntellectualSites/PlotSquared/wiki/API-Flag)
