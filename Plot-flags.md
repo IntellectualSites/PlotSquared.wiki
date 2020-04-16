@@ -105,6 +105,7 @@ snowball spectral_arrow shulker_bullet potion trident
 |----------------------------------------------------------------|--------------------------------------------------------------------------------| ------------------- |
 | redstone | Set to `false` to disable redstone in the plot | True |
 | fly | Set to `true` to enable flight within the plot when in survival or adventure mode. | False |
+| chat | Set to `false` to prevent plot chat on the plot. | False |
 | notify-leave | Set to `true` to notify the plot owners when someone leaves the plot. | False |
 | notify-enter | Set to `true` to notify the plot owners when someone enters the plot. | False |
 | hide-info | Set to `true` to hide plot information | False  |
