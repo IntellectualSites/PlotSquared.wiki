@@ -1,5 +1,3 @@
-# The wiki is being rewritten for PlotSquared v5. Some information might not be up to date or fitting (yet).
-
 #### Plot plugin by Citymonstret & Empire92 & MBon29 & dordsor21 & NotMyFault
  - #### [`Discord`](https://discord.gg/KxkjDVg) | [`Spigot Forums`](https://www.spigotmc.org/threads/plotsquared.29970/)
  - [`Source`](https://github.com/IntellectualSites/PlotSquared/tree/v5) | [`API Documentation`](https://github.com/IntellectualSites/PlotSquared/wiki/API-Documentation) | [`Java Docs`](https://ci.athion.net/job/PlotSquared-v5-Releases/javadoc/)
