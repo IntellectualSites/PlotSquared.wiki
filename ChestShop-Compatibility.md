@@ -7,7 +7,7 @@
 to this:
 ```YML
     flags: 
-      use: #signs
+      use: '#signs'
 ```
 4. This will let players interact with all types and states of signs.
 5. Then use `/plot reload`
