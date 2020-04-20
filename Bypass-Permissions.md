@@ -22,6 +22,7 @@
  - plots.admin.pve.unowned
  - plots.admin.pve.other
  - plots.admin.entry.denied
+ - plots.admin.chat.bypass
 
 ### Command bypass
  - plots.admin.command.schematic
