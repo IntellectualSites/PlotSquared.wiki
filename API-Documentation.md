@@ -34,7 +34,7 @@ If you need to access the Bukkit module of PlotSquared, you need to add `PlotSqu
 ```gradle
 repositories {
     maven { url = "https://maven.enginehub.org/repo/" } // WorldEdit
-    maven { url = "https://plotsquared.com/mvn/" } // PlotSquared
+    maven { url = "https://mvn.intellectualsites.com/content/groups/public/" } // PlotSquared
 }
 
 // PlotSquared API
