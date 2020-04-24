@@ -17,15 +17,15 @@ You need to add the WorldEdit repository as well.
 </repository>
 <!-- PlotSquared -->
 <repository>
-    <id>plotsquared</id>
-    <url>https://plotsquared.com/mvn/</url>
+    <id>IntellectualSites</id>
+    <url>https://mvn.intellectualsites.com/content/groups/public/</url>
 </repository>
 
 <!-- PlotSquared API -->
 <dependency>
-  <groupId>com.plotsquared</groupId>
-  <artifactId>PlotSquared</artifactId>
-  <version>5.1</version> <!-- Or 'latest' -->
+    <groupId>com.plotsquared</groupId>
+    <artifactId>PlotSquared</artifactId>
+    <version>5.1</version> <!-- Or 'latest' -->
 </dependency>
 ```
 
