@@ -1,921 +1,1143 @@
-If a command or permission contains the `Other` description, it means that a command supports several sub-commands or has several purposes.    
-Permissions documented with `Other` are either secondary permissions **OR** contain administrative overrides (indicated with `.admin.` inside the permission.    
-Make sure to checkout our [permission packs](https://github.com/IntellectualSites/PlotSquared/wiki/Permission-Packs) to avoid redundant permission assignments.
+# Main Command
 
-# Contents
-###### CLAIMING
- - [/plot buy](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#buy)    
- - [/plot claim](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#claim)    
- - [/plot auto](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#auto)    
- - [/plot delete](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#delete)    
- - [/plot swap](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#swap)    
- - [/plot move](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#move)    
- - [/plot copy](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#copy)    
- - [/plot grant](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#grant)    
- - [/plot setowner](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#setowner)    
+All commands beginn with `/plot`.
 
-###### TELEPORT
- - [/plot visit](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#visit)    
- - [/plot kick](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#kick)    
- - [/plot middle](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#middle)    
+As alternativ or short-command you can use the following aliases:
+`plots, p, plotsquared, p2, ps, 2, plotme`
 
-###### SETTINGS
- - [/plot trust](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#trust)    
- - [/plot add](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#add)    
- - [/plot deny](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#deny)    
- - [/plot remove](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#remove)    
- - [/plot merge](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#merge)    
- - [/plot unlink](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#unlink)    
- - [/plot trust](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#trust)    
- - [/plot setflag](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#setflag)    
- - [/plot done](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#done)    
- - [/plot continue](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#continue)    
- - [/plot setdescription](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#setdescription)    
- - [/plot alias](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#alias)    
- - [/plot sethome](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#sethome)    
- - [/plot toggle](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#toggle)    
+# Command Overview
 
-###### CHAT
- - [/plot inbox](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#inbox)    
- - [/plot comment](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#comment)    
- - [/plot chat](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#chat)    
+PlotSquared have an amount of commands for different uses. At here you find the complete command list with her syntax and permissions.
 
-###### SCHEMATIC
- - [/plot save](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#save)    
- - [/plot load](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#load)    
- - [/plot download](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#download)    
- - [/plot schematic](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#schematic-1)    
- - [/plot bo3](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#bo3)    
+command-categories:
+ - [Basics](plotsquared/commands-and-permissions#basics)
+ - [Info](plotsquared/commands-and-permissions#info)
+ - [Teleport](plotsquared/commands-and-permissions#teleport)
+ - [Chat](plotsquared/commands-and-permissions#chat)
+ - [Claiming](plotsquared/commands-and-permissions#claiming)
+ - [Settings](plotsquared/commands-and-permissions#settings)
+ - [Schematic](plotsquared/commands-and-permissions#schematic)
+ - [Rating](plotsquared/commands-and-permissions#rating)
+ - [Administration](plotsquared/commands-and-permissions#administration)
+ - [Debug](plotsquared/commands-and-permissions#debug)
+ - [Other permissions](plotsquared/commands-and-permissions#other-permissions)
 
-###### APPEARANCE
- - [/plot set](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#set)    
- - [/plot clear](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#clear)    
- - [/plot music](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#music)    
- - [/plot setbiome](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#setbiome)    
+> **Info:** If a command or permission contains the `Secondary` description, it means that a command supports several sub-commands or has several purposes. Furthermore, permissions with `.admin` contain administrative overrides.
+{.is-info}
 
-###### INFO
- - [/plot confirm](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#confirm)    
- - [/plot info](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#info-1)    
- - [/plot list](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#list)    
- - [/plot plugin](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#plugin)    
- - [/plot rate](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#rate)    
- - [/plot target](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#target)    
- - [/plot help](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#help) 
- - [/plot caps](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#caps)       
+> **Tip:** You can checkout our [permission-packs](https://github.com/IntellectualSites/PlotSquared/wiki/Permission-Packs) to avoid redundant permission assignments.
+{.is-success}
 
-###### DEBUG
- - [/plot debugsavetest](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugsavetest)    
- - [/plot debugloadtest](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugloadtest)    
- - [/plot debugallowunsafe](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugallowunsafe)    
- - [/plot debug](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debug)    
- - [/plot relight](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#relight)    
- - [/plot debugpaste](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugpaste)    
- - [/plot debugclaimtest](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugclaimtest)    
- - [/plot debugroadregen](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugroadregen)    
- - [/plot debugexec](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugexec)    
- - [/plot debugfixflags](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#debugfixflags)    
+# Basics
 
-###### ADMINISTRATION
- - [/plot update](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#update)    
- - [/plot template](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#template)    
- - [/plot setup](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#setup)    
- - [/plot area](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#area)    
- - [/plot createroadschematic](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#createroadschematic)    
- - [/plot regenallroads](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#regenallroads)    
- - [/plot purge](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#purge)    
- - [/plot reload](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#reload)    
- - [/plot database](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#database)    
- - [/plot condense](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#condense)    
- - [/plot trim](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#trim)    
- - [/plot cluster](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#cluster)    
- - [/plot weanywhere](https://github.com/IntellectualSites/PlotSquared/wiki/Commands#weanywhere)    
+## HELP
 
-# Commands
-## [BUY](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Buy.java)    
-#### Description
-`Buy the plot you are standing on`
-#### Usage    
-`/plot buy`    
-#### Permissions
-`plots.buy`    
-***
+Get this help menu
 
-## [SAVE](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Save.java)    
-#### Description
-`Save your plot`
-#### Usage    
-`/plot save`    
-#### Aliases
-`[ backup ]`
-#### Permissions
-##### Primary
- - `plots.save`    
-***
+**Usage:**
+`/plot help [category|#]`
 
-## [LOAD](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Load.java)    
-#### Description
-`Load your plot`
-#### Usage    
- - `/plot restore`    
-##### Other    
- - `/plot load <index>`    
-#### Aliases
-`[ load,restore ]`
-#### Permissions
-##### Primary
- - `plots.load`    
-***
+**Usage:**
+`[ ? ]`
 
-## [CONFIRM](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Confirm.java)    
-#### Description
-`Confirm an action`
-#### Usage    
-`/plot confirm`    
-#### Aliases
-`[ confirm ]`
-#### Permissions
-`plots.use`    
-***
+**Permissions:**
+`plots.use` - Access to the command `/plot help`
 
-## [TEMPLATE](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Template.java)    
-#### Description
-`Create or use a world template`
-#### Usage    
-##### Primary    
- - `/plot template [import|export] <world> <template>`    
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Help.java)
 
-##### Other    
+## CONFIRM
+
+Confirm an action
+
+**Usage:**
+`/plot confirm`
+
+**Permissions:**
+`plots.confirm` - Access to the command `/plot confirm`
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Confirm.java)
+
+# Info
+
+## INFO
+
+Display plot info
+
+With `-f` you get the administrative override to bypass the `hide-info` flag.
+
+**Usage:**
+
+Primary:
+`/plot info [X;Z] [-f]`
+
+Secondary:
+`/p info [X;Z] <categorie: members, alias, biome, seen, denied, flags, id, size, trusted, owner, rating>`
+
+**Aliases:**
+`[ i ]`
+
+**Permissions:**
+Primary:
+- `plots.info` - Access to the command `/plot info`
+
+Secondary:
+- `plots.admin.info.force` - Access to the command flag `-f`
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Info.java)
+
+## LIST
+
+List plots
+
+**Usage:**
+
+Primary:
+`/plot list <forsale | mine | shared | world | top | all | unowned | unknown | player | world | done |fuzzy <search...>> [#]`
+
+Secondary:
+`/plot list fuzzy <search...> [#]`
+
+**Aliases:**
+`[ l, find, search ]`
+
+**Permissions:**
+
+Primary:
+`plots.list` - Access to the command `/plot list`
+
+Secondary:
+ - `plots.list.world.<arg>` 
+ - `plots.list.top` - Access to the command `/plot list top`
+ - `plots.list.mine` - Access to the command `/plot list mine`
+ - `plots.list.world` - Access to the command `/plot list world`
+ - `plots.list.done` - Access to the command `/plot list done`
+ - `plots.list.all` - Access to the command `/plot list all`
+ - `plots.list.shared` - Access to the command `/plot list shared`
+ - `plots.list.expired` - Access to the command `/plot list expired`
+ - `plots.list.unowned` - Access to the command `/plot list unowned`
+ - `plots.list.world.<world>"` - Access to the command `/plot list world <world>`
+ - `plots.list.player` - Access to the command `/plot list player <player>`
+ - `plots.list.forsale` - Access to the command `/plot list forsale`
+ - `plots.list.unknown` - Access to the command `/plot list unknown`
+ - `plots.list.area` - Access to the command `/plot list area`
+ - `plots.list.fuzzy` - Access to the command `/plot list fuzzy #`
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/ListCmd.java)
+
+## TARGET
+
+Target a plot with your compass
+
+**Usage:**
+`/plot target <<X;Z> | nearest>`
+
+**Permissions:**
+`plots.target` - Access to the command `/plot target`
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Target.java)
+
+## CAPS
+
+Show plot mob and entity caps
+
+**Usage:**
+`/plot caps`
+
+**Permissions:**
+Primary:
+- `plots.caps` - Access to the command `/plot caps`
+
+Secondary:
+- `plots.admin.caps.other` - Administrative override to manage caps at other plots
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Caps.java)
+
+# Teleport
+
+## HOME
+
+Teleport to your plot(s).
+
+**Usage:**
+
+normal:
+- `/plot home`
+- `/plot home <#>`
+- `/plot home <area/world> <#>`
+
+alias:
+- `/plot home <alias>`
+
+coordinates:
+- `/plot home <X>;<Z>`
+- `/plot home <area/world> <X>;<Z>`
+- `/plot home <area/world>;<X>;<Z>`
+
+
+**Aliases:**
+`[ h ]`
+
+**Permissions:**
+
+Primary:
+`plots.home` - Access to the command `/plot home`
+
+Secondary:
+`plots.visit.owned` - Access to visit owned plots
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/plotsquared/core/command/HomeCommand.java)
+
+## Visit
+
+Visit someones plot.
+
+normal:
+- `/plot visit <player>`
+- `/plot visit <player> <area/world>`
+- `/plot visit <player> <area/world> <#>`
+
+alias:
+- `/plot visit <alias>`
+
+coordinates:
+- `/plot visit <X>;<Z>`
+- `/plot visit <area/world>;<X>;<Z>`
+
+**Aliases:**
+`[ v, tp, teleport, goto, warp ]`
+
+**Permissions:**
+
+Primary:
+ - `plots.visit` - Access to the command `/plot visit`
+ - `plots.visit.other` - Access to visit other people's plots
+
+Secondary:
+ - `plots.visit.unowned` - Access to visit unowned plots
+ - `plots.visit.owned` - Acecss to visit owned plots
+ - `plots.visit.shared` - Access to visit shared plots
+ - `plots.admin.visit.untrusted` - Access to visit plots where the player is not trusted to
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Visit.java)
+
+## MIDDLE
+
+Teleports you to the center of the plot.
+
+**Usage:**
+`/plot middle`
+
+**Aliases:**
+`[ center, centre ]`
+
+**Permissions:**
+`plots.middle` - Access to the command `/plot middle`    
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Middle.java)
+
+# Chat
+
+## COMMENT
+
+Comment on a plot
+
+**Usage:**
+`/plot comment [X;Z] <message-type: owner | public | report (= for staff)> <comment>`
+
+**Aliases:**
+`[ msg ]`
+
+**Permissions:**
+`plots.comment` - Access to the command `/plots comment`
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Comment.java)
+
+## INBOX
+
+List the comments for a plot / delete a message or clear the list
+
+**Usage:**
+
+Primary:
+`/plot inbox`
+
+Secondary:
+`/plot inbox <message-type: owner | public | report> [delete <index> | clear | page]`
+
+**Permissions:**
+`plots.inbox` - Access to the command `/plots inbox`
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Inbox.java)
+
+## CHAT
+
+Toggle plot chat on or off
+
+**Usage:**
+`/plot chat`
+
+**Permissions:**
+
+Primary:
+`plots.chat` - Access to the command `/plot chat`
+
+Secondary:
+`plots.chat.color` - Access to color codes in plot chat
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Chat.java)
+
+# Claiming
+
+## BUY
+
+Buy the plot you are standing on.
+
+For this command the economy feature is to activate in the `worlds.yml` for this world. Additionally you can change the the prices for "merge", "sell" and "claim" at tis config part too.
+
+**Usage:**
+`/plot buy`
+
+**Permissions:**
+`plots.buy` - Access to `/plot buy`
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Buy.java)
+
+## CLAIM
+
+Claim the current plot you are standing on, if you're not activated the economy feature in the `worlds.yml` for this world.
+If you activated the "specify_on_claim" option in the worlds.yml you can define a plot-schematic.
+
+**Usage:**
+
+Primary:
+`/plot claim`
+Secondary:
+`/plot claim <schematic>`
+
+**Aliases:**
+`[ c ]`
+
+**Permissions:**
+
+Primary:
+ - `plots.claim` - Access to `/plot claim`    
+ - `plots.plot.<max plot amount>` - Limit the amounts of plots a player can claim
+
+Secondary:
+ - `plots.claim.<schem>` - Dynamic permission associated with your schematic, if used.
+ - `plots.admin.command.schematic` - Administrative access to schematic claims.
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Claim.java)
+
+## AUTO
+
+Claim the nearest plot in your world if you're not activated the economy feature in the `worlds.yml` for this world.
+
+**Usage:**
+`/plot auto [length, width]`
+
+**Aliases:**
+`[ a ]`
+
+**Permissions:**
+
+Primary:
+ - `plots.auto` - Access to the command `/plot auto`    
+ - `plots.plot.<max plot amount>` - Limit the amounts of plots a player can claim
+
+Secondary:
+ - `plots.claim.<schem>` - Dynamic permission associated with your schematic, if used.
+ - `plots.auto.mega` - Access to the length and width arguments
+ - `plots.admin.command.schematic` - Administrative access to schematic claims.
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Auto.java)
+
+# Settings
+
+## SETOWNER
+
+Set the plot owner.
+
+**Usage:**
+`/plot setowner <player>`
+
+**Aliases:**
+`[ owner, so, seto ]`
+
+**Permissions:**
+
+Primary:
+`plots.set.owner` - Access to the command `/plot setowner`
+Secondary:
+`plots.admin.command.setowner` - Administrative override
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Owner.java)
+
+## ADD
+
+Allow a user to build in a plot while the plot owner is online.
+
+**Usage:**
+`/plot add <player | *>`
+
+**Permissions:**
+
+Primary:
+`plots.add` - Access to the command `/plot add`
+ 
+Secondary:
+ - `plots.admin.command.trust` - Administrative override
+ - `plots.trust.everyone` - Access to add everyone
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Add.java)
+
+## TRUST
+
+Allow a user to build in a plot and use WorldEdit while the plot owner is offline.
+
+**Usage:**
+`/plot trust <player | *>`
+
+**Aliases:**
+`[ t ]`
+
+**Permissions:**
+
+Primary:
+`plots.trust` - Access to the command `/plot trust`
+
+Secondary:
+ - `plots.admin.command.trust` - Administrative override
+ - `plots.trust.everyone` - Access to trust everyone
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Trust.java)
+
+## REMOVE
+
+Remove a player from a plot
+
+**Usage:**
+`/plot remove <player | *>`
+
+**Aliases:**
+`[ r, untrust, ut, undeny, ud, unban ]`
+
+**Permissions:**
+
+Primary:
+`plots.remove` - Access to the command `/plot remove`
+
+Secondary:
+`plots.admin.command.remove` Administrative override
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Remove.java)
+
+## DENY
+
+Deny a user from entering a plot.
+
+**Usage:**
+`/plot deny <player | *>`
+
+**Aliases:**
+`[ d, ban ]`
+
+**Permissions:**
+
+Primary:
+`plots.deny` - Access to the command `/plot deny`
+
+Secondary:
+ - `plots.admin.command.deny` - Administrative override
+ - `plots.admin.entry.denied` - Administrative override to bypass plot deny
+ - `plots.deny.everyone` - Access to deny everyone
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Deny.java)
+
+## GRANT
+
+Manage plot grants.
+
+**Usage:**
+`/plot grant <check | add> [player]`
+
+**Permissions:**
+
+ - `plots.grant` - Access to the command `/plot grant`
+ - `plots.grant.add` - Access to the command `/plot grant add`
+ - `plots.grant.check` - Access to the command `/plot grant check`
+ 
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Grant.java)
+
+## KICK
+
+Kick a player from your plot.
+
+**Usage:**
+`/plot kick <player | *>`
+
+**Aliases:**
+`[ k ]`
+
+**Permissions:**
+
+Primary:
+`plots.kick` - Access to the command `/plot kick`
+Secondary:
+`plots.admin.command.kick` - Administrative override
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Kick.java)
+
+## MERGE
+
+Merge the plot you are standing on with another plot.
+
+**Usage:**
+`/plot merge <all | n | e | s | w> [removeroads]`
+
+**Aliases:**
+`[ m ]`
+
+**Permissions:**
+
+Primary:
+`plots.merge` - Access to the command `/plot claim`
+
+Secondary:
+ - `plots.merge.<amount>` - Limit the amount of plots a player can merge to a mega plot
+ - `plots.admin.command.merge` - Administrative override
+ - `plots.merge.other` - Access to merge the plot with other people
+ - `plots.merge.keeproad` - Access to use the keeproad argument
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Merge.java)
+
+## UNLINK
+
+Unlink a mega-plot (merged plot)
+
+**Usage:**
+`/plot unlink [createroads]`
+
+**Aliases:**
+`[ u, unmerge ]`
+
+**Permissions:**
+
+Primary:
+`plots.unlink` - Access to the command `/plot unlink`
+
+Secondary:
+`plots.admin.command.unlink` - Administrative override
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Unlink.java)
+
+## SETHOME
+
+Set the plot-home you're standing on. The plothome is the position where the player will teleported if he use the `/p home` or `/p visit` command. With the argument `none` you reset the position.
+
+**Usage:**
+`/plot set home [none]`
+
+**Aliases:**
+`[ sh, seth, sethome ]`
+
+**Permissions:**
+- `plots.set.home` - Access to the command `/plot set home`
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/SetHome.java)
+
+## ALIAS
+
+Set the plot name
+
+**Usage:**
+- `/plot alias set <alias>`
+- `/plot alias remove <alias>`
+
+**Aliases:**
+`[ setalias, sa, name, rename, setname, seta, nameplot ]`
+
+**Permissions:**
+
+Primary:
+- `plots.alias.set` - Access to the command `/plot alias set`
+- `plots.alias.remove` - Access to the command `/plot alias remove`
+
+Secondary:
+- `plots.admin.alias.set` - Administrative override to set an alias
+- `plots.admin.alias.remove` - Administrative override to remove an alias
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Alias.java)
+
+## SETDESCRIPTION
+
+Set the plot description
+
+**Usage:**
+`/plot desc <description>`
+
+**Aliases:**
+`[ setdescription, setdesc, setd, description ]`
+
+**Permissions:**
+`plots.set.desc` - Access to the command `/plot set description`
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Desc.java)
+
+## MUSIC
+
+Player music in a plot
+
+**Usage:**
+`/plot music`
+
+**Permissions:**
+`plots.music` - Access to the command `/plot music`
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Music.java)
+
+## SETBIOME
+
+List all possible biomes or change the plot biome. (You can change the biome with WorldEdit / FAWE too.) If you clear or delete the plot, you reset the biom setting too, so the default biome (changeable in the `worlds.yml`) will be used.
+
+**Usage:**
+`/plot biome [biome]`
+
+**Aliases:**
+`[ biome, sb, setb, b ]`
+
+**Permissions:**
+`plots.set.biome` - Access to the command `/plot set biome`  
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Biome.java)
+
+## SETFLAG
+
+Manage plot flags.
+
+**Usage:**
+
+Primary:
+`/plot flag`
+
+Secondary:
+ - `/plot flag info <flag>`
+ - `/plot flag set <flag> <value>`
+ - `/plot flag add <flag> <values>`
+ - `/plot flag remove <flag> [values]`
+
+**Aliases:**
+`[ f, flag ]`
+
+**Permissions:**
+
+Primary:
+`plots.flag` - Access to the command `/plot flag`
+
+Secondary:
+ - `plots.set.flag` - Access to the command `/plot set flag`
+ - `plots.flag.remove` - Access to the command `/plot flag remove`
+ - `plots.flag.add` - Access to the command `/plot flag add`
+ - `plots.set.flag.other` - Access to set flag on other people's plots
+ - `plots.set.flag.<arg>` - Access to the command `/plot set flag <arg>`
+ - `plots.flag.list` - Access to the command `/plot flag list`
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/FlagCommand.java)
+
+## DONE
+
+Mark a plot as done
+
+**Usage:**
+`/plot done`
+
+**Aliases:**
+`[ submit ]`
+
+**Permissions:**
+
+Primary:
+`plots.done` - Access to the command `/plot done`
+Secondary:
+`plots.admin.command.done` - Administrative override
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Done.java)
+
+## CONTINUE
+
+Continue a plot that was previously marked as done
+
+**Usage:**
+`/plot continue`
+
+**Permissions:**
+
+Primary:
+`plots.continue` - Access to the command `/plot continue`
+Secondary:
+`plots.admin.command.continue` - Administrative override
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Continue.java)
+
+## TOGGLE
+
+Toggle per user settings
+
+**Usage:**
+`/plot toggle <chat | chatspy | clear-confirmation | time | titles | worldedit>`
+
+**Permissions:**
+
+Primary:
+- `plots.use` - Access to the command `/plot toggle`
+
+Secondary:
+- `plots.admin.command.chat` - Access to the command `/plot toggle chat-spy`
+- `plots.worldedit.bypass` - Access to the command `/plot wea`
+- `plots.toggle.chat` - Access to the command `/plot chat`
+- `plots.admin.command.autoclear` - Access to the command `/plot toggle clear-confirmation`
+- `plots.toggle.titles` - Access to the command `/plot toggle titles`
+- `plots.toggle.time` - Access to the command `/plots toggle time`
+- `plots.toggle.debug` - Access to the command `/plots toggle debug`
+- `plots.admin.debug.other` - Administrative override to toggle the debugmode for other players
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Toggle.java)
+
+## SET
+
+Set a plot value
+
+**Usage:**
+`/plot set <biome | alias | home | floor | wall | all | air | main | middle | outline | border> <value...>`
+
+**Aliases:**
+`[ s ]`
+
+**Permissions:**
+
+Primary:
+`plots.set` - Access to the command `/plot set`
+ 
+Secondary:
+ - `plots.set." + <component>`
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Set.java)
+
+## COPY
+
+Copy a plot.
+
+**Usage:**
+`/plot copy <X;Z>`
+
+**Aliases:**
+`[ copypaste ]`
+
+**Permissions:**
+
+Primary:
+`plots.copy` - Access to the command `/plot copy`
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Copy.java)
+
+## MOVE
+
+Move a plot.
+
+**Usage:**
+`/plot move <X;Z>`
+
+**Permissions:**
+
+Primary:
+`plots.move` - Access to the command `/plot move`
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Move.java)
+
+## BACKUP
+
+Manage plot backups
+
+**Usage:**
+`/plot backup <save | list | load>`
+
+
+**Permissions:**
+
+Primary:
+`plots.backup` - Access to the command `/plot backup`
+ 
+Secondary:
+ - `plots.backup.save` - Access to the command `/plot backup save`
+ - `plots.backup.load` - Access to the command `/plot backup load`
+ - `plots.backup.list` - Access to the command `/plot backup list`
+ - `plots.admin.backup.other` - Administrative override to manage backups at other plots
+
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Backup.java)
+
+## CLEAR
+
+Clear the plot you stand on. It doesn't reset any plot settigns or flag (with exception of the biome setting).
+
+**Usage:**
+`/plot clear`
+
+**Aliases:**
+`[ reset ]`
+
+**Permissions:**
+
+Primary:
+`plots.clear` - Access to the command `/plot clear`
+
+Secondary:
+ - `plots.admin.command.clear` - Administrative override
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Clear.java)
+
+## DELETE
+
+Delete the plot you stand on.
+
+**Usage:**
+`/plot delete`
+
+**Aliases:**
+`[ dispose, del ]`
+
+**Permissions:**
+
+Primary:
+`plots.delete` - Access to the command `/plot delete`
+Secondary:
+`plots.admin.command.delete` - Administrative override to delete plots.
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Delete.java)
+
+# Schematic
+
+## SAVE
+
+Save your plot
+
+**Usage:**
+`/plot save`
+
+**Permissions:**
+Primary: 
+- `plots.save` - Access to the command `/plot save`
+
+Secondary:
+- `plots.admin.command.save` - Administrative override to save plots
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Save.java)
+
+## LOAD  
+
+List the plot snapshots (after: `/plot save`) or load a snapshot
+
+**Usage:**
+ - `/plot load`
+ - `/plot load <index>`
+
+**Aliases:**
+`[ restore ]`
+
+**Permissions:**
+Primary:
+- `plots.load` - Access to the command `/plot load`
+
+Secondary:
+- `plots.admin.command.load` - Administrative override to load a plot.
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Load.java)
+
+## DOWNLOAD
+
+Download your plot
+
+**Usage:**
+`/plot download [schematic | world]`
+
+**Aliases:**
+`[ download, dl ]`
+
+**Permissions:**
+Primary:
+ - `plots.download` - Access to the command `/plot download`    
+ - `plots.download.world` - Access to the command `/plot download <world>`
+ 
+ Secondary:
+ - `plots.admin.command.download` - Administrative override to download other plots 
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Download.java)
+
+## SCHEMATIC
+
+Schematic command
+
+**Usage:**
+`/plot schematic <save | saveall | paste>`
+
+**Aliases:**
+`[ sch, schem ]`
+
+**Permissions:**
+
+Primary:
+ - `plots.schematic` - Access to the command `/plot schematic`
+ 
+Secondary:
+ - `plots.admin.command.schematic.paste` - Administrative override to paste schematics
+ - `plots.admin.command.schematic.save` - Administrative override to save schematics
+ - `plots.schematic.save` - Access to the command `/plot schematic save`
+ - `plots.schematic.paste` - Access to the command `/plot schematic paste `
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/SchematicCmd.java)
+
+# Rating
+
+## LIKE
+
+Like a plot
+
+**Usage:**
+`/plot like [next | purge]`
+
+**Permissions:**
+
+Primary:
+`plots.like` - Access to the command `/plot like`
+ 
+Secondary:
+ - `plots.admin.command.rate` - Administrative override for ratings
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Like.java)
+
+## Dislike
+
+Dislike a plot
+
+**Usage:**
+`/plot dislike [next | purge]`
+
+**Permissions:**
+
+Primary:
+`plots.dislike` - Access to the command `/plot like`
+ 
+Secondary:
+ - `plots.admin.command.rate` - Administrative override for ratings
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Disike.java)
+
+## RATE
+
+Rate the plot
+
+**Usage:**
+`/plot rate [# | next | purge]`
+
+**Aliases:**
+`[ rt ]`
+
+**Permissions:**
+
+Primary:
+ -`plots.rate` - Access to the command `/plot rate`
+
+Secondary:
+ - `plots.comment` - Access to the command `/plot comment`
+ - `plots.admin.command.rate` - Administrative override for ratings
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Rate.java)
+
+# Administration
+
+## PLUGIN
+
+Show plugin information
+
+**Usage:**
+`/plot plugin`
+
+**Aliases:**
+`[ version ]`
+
+**Permissions:**
+`plots.use` - Access to the command `/plot plugin`
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/PluginCmd.java)
+
+## TEMPLATE
+
+Create or use a world template
+
+**Usage:**
+
+Primary:
+ - `/plot template [import | export] <world> <template>`    
+
+Secondary:
  - `/plot template <import|export> <world> [template]`
  - `/plot template export <world>`
  - `/plot template import <world> <template>`    
 
-#### Aliases
-`[ template ]`
-#### Permissions
-`plots.admin`    
-***
+**Permissions:**
+`plots.admin` - Access to the command `/plot template`
 
-## [DOWNLOAD](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Download.java)    
-#### Description
-`Download your plot`
-#### Usage    
-`/plot download [schematic|world]`    
-#### Aliases
-`[ download,dl ]`
-#### Permissions
- - `plots.download`    
- - `plots.download.world`
-***
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Template.java)
 
-## [SETUP](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Setup.java)    
-#### Description
-`Setup wizard for plot worlds`
-#### Usage    
-`/plot setup`    
-#### Aliases
-`[ setup,create ]`
-#### Permissions
-`plots.admin.command.setup`    
-***
+## SETUP
 
-## [AREA](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Area.java)    
-#### Description
-`Create a new PlotArea`
-#### Usage    
-##### Primary    
+Setup wizard for plot worlds
+
+**Usage:**
+`/plot setup`
+
+**Aliases:**
+`[ create ]`
+
+**Permissions:**
+`plots.admin.command.setup` 
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Setup.java)
+
+## AREA
+
+Create a new PlotArea
+
+**Usage:**
+Primary:
  - `/plot area <create|info|list|tp|regen>`    
 
-##### Other    
+Secondary:
  - `/plot visit [area]`
- - `info [area]`
- - `create [world[:id]] [<modifier>=<value>]...`
+ - `/plot area info [area]`
  - `/plot area create [world[:id]] [<modifier>=<value>]...`
- - `list [#]`    
+ - `/plot area list [#]`    
 
-#### Aliases
-`[ area,world ]`
-#### Permissions
- - `plots.area`    
- - `plots.area.list`
- - `plots.area.info`
- - `plots.area.create`
- - `plots.area.tp`
- - `plots.area.regen`
-***
+**Aliases:**
+`[ world ]`
 
-## [DEBUGSAVETEST](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/DebugSaveTest.java)    
-#### Description
-`This command will force the recreation of all plots in the DB`
-#### Usage    
-`/plot debugsavetest`    
-#### Aliases
-`[ debugsavetest ]`
-#### Permissions
-`plots.debugsavetest`    
-***
+**Permissions:**
+ - `plots.area` - Access to the command `/plot area`    
+ - `plots.area.list` - Access to the command `/plot area list`
+ - `plots.area.info` - Access to the command `/plot area info`
+ - `plots.area.create` - Access to the command `/plot area create`
+ - `plots.area.tp` - Access to the command `/plot area tp`
+ - `plots.area.regen` - Access to the command `/plot area regen`
 
-## [DEBUGLOADTEST](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/DebugLoadTest.java)    
-#### Description
-`This debug command will force the reload of all plots in the DB`
-#### Usage    
-`/plot debugloadtest`    
-#### Aliases
-`[ debugloadtest ]`
-#### Permissions
-`plots.debugloadtest`    
-***
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Area.java)
 
-## [CREATEROADSCHEMATIC](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/CreateRoadSchematic.java)    
-#### Description
-`Add a road schematic to your world using the roads around your current plot`
-#### Usage    
-`/plot createroadschematic`    
-#### Aliases
-`[ createroadschematic,crs ]`
-#### Permissions
-`plots.createroadschematic`    
-***
+## CREATEROADSCHEMATIC
 
-## [DEBUGALLOWUNSAFE](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/DebugAllowUnsafe.java)    
-#### Description
-`Allow unsafe actions until toggled off`
-#### Usage    
-`/plot debugallowunsafe`    
-#### Aliases
-`[ debugallowunsafe ]`
-#### Permissions
-`plots.debugallowunsafe`    
-***
+Add a road schematic to your world using the roads around your current plot
 
-## [REGENALLROADS](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/RegenAllRoads.java)    
-#### Description
-`Regenerate all roads in the map using the set road schematic`
-#### Usage    
-`/plot regenallroads <world> [height]`    
-#### Aliases
-`[ regenallroads,rgar ]`
-#### Permissions
-`plots.regenallroads`    
-***
+**Usage:**
+`/plot createroadschematic`
 
-## [CLAIM](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Claim.java)   
-#### Description
-`Claim the current plot you're standing on.
-If you activated the "specify_on_claim" option in the worlds.yml you can define a plot-schematic.`
-#### Usage
- - `/plot claim`
-##### Other    
- - `/plot claim <schematic>`
-#### Aliases
-`[ claim,c ]`
-#### Permissions
- - `plots.claim`    
- - `plots.plot.<#>`
- - `plots.claim." + schematic`
- - `plots.claim.<arg>`
- - `plots.admin.command.schematic`
-***
+**Aliases:**
+`[ crs ]`
 
-## [AUTO](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Auto.java)    
-#### Description
-`Claim the nearest plot`
-#### Usage    
-`/plot auto [length,width]`    
-#### Aliases
-`[ auto,a ]`
-#### Permissions
- - `plots.auto`    
- - `plots.plot.<#>`
- - `plots.claim." + schematic`
- - `plots.auto.mega`
- - `plots.claim.<arg>`
- - `plots.admin.command.schematic`
-***
+**Permissions:**
+- `plots.createroadschematic` - Access to the command `/plot createroadschematic`
 
-## [VISIT](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Visit.java)    
-#### Description
-`Visit someones plot`
-#### Usage   
- - `/plot visit [player|alias|world|id] [#]`    
- - `/plot visit <world>;<id> [#]`    
-#### Aliases
-`[ visit,v,tp,teleport,goto,home,h ]`
-#### Permissions
- - `plots.visit`    
-##### Other
- - `plots.visit.unowned`
- - `plots.home`
- - `plots.visit.owned`
- - `plots.visit.shared`
- - `plots.visit.other`
-***
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/CreateRoadSchematic.java)
 
-## [SET](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Set.java)    
-#### Description
-`Set a plot value`
-#### Usage    
-`/plot set <biome|alias|home|flag> <value...>`    
-#### Aliases
-`[ set,s ]`
-#### Permissions
- - `plots.set`    
-##### Other
- - `plots.set." + component`
- - `plots.set.<arg>`
-***
+## REGENALLROADS
 
-## [CLEAR](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Clear.java)    
-#### Description
-`Clear a plot`
-#### Usage    
-`/plot clear`    
-#### Aliases
-`[ clear,reset ]`
-#### Permissions
- - `plots.clear`    
-##### Other
- - `plots.admin.command.clear`
- - `plots.continue`
-***
+Regenerate all roads in the map using the set road schematic
 
-## [DELETE](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Delete.java)    
-#### Description
-`Delete a plot`
-#### Usage    
-`/plot delete`    
-#### Aliases
-`[ delete,dispose,del,reset ]`
-#### Permissions
- - `plots.delete`    
-##### Other
- - `plots.admin.command.delete`
-***
+**Usage:**
+`/plot regenallroads <world> [height]`
 
-## [TRUST](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Trust.java)    
-#### Description
-`Allow a user to build in a plot and use WorldEdit while the plot owner is offline.`
-#### Usage    
-`/plot trust <player|*>`    
-#### Aliases
-`[ trust,t ]`
-#### Permissions
- - `plots.trust`    
-##### Other
- - `plots.admin.command.trust`
- - `plots.trust.everyone`
-***
+**Aliases:**
+`[ rgar ]`
 
-## [ADD](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Add.java)    
-#### Description
-`Allow a user to build in a plot while the plot owner is online.`
-#### Usage    
-`/plot add <player|*>`    
-#### Permissions
- - `plots.add`    
-##### Other
- - `plots.admin.command.trust`
- - `plots.trust.everyone`
-***
+**Permissions:**
+- `plots.regenallroads` - Access to the command `/plot regenallroads`     
 
-## [DENY](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Deny.java)    
-#### Description
-`Deny a user from a plot`
-#### Usage    
-`/plot deny <player|*>`    
-#### Aliases
-`[ deny,d,ban ]`
-#### Permissions
- - `plots.deny`    
-##### Other
- - `plots.admin.command.deny`
- - `plots.deny.everyone`
-***
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/RegenAllRoads.java)
 
-## [REMOVE](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Remove.java)    
-#### Description
-`Remove a player from a plot`
-#### Usage    
-`/plot remove <player|*>`    
-#### Aliases
-`[ remove,r,untrust,ut,undeny,ud,unban ]`
-#### Permissions
- - `plots.remove`    
-##### Other
- - `plots.admin.command.remove`
-***
+## PURGE
 
-## [INFO](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Info.java)    
-#### Description
-`Display plot info`
-#### Usage    
-`/plot info <id>`    
-#### Aliases
-`[ info,i ]`
-#### Permissions
-`plots.info`    
-***
+Purge all plots for a world
 
-## [LIST](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/ListCmd.java)    
-#### Description
-`List plots`
-#### Usage    
- - `/plot list <forsale|mine|shared|world|top|all|unowned|unknown|player|world|done|fuzzy <search...>> [#]`    
-##### Other    
- - `/plot list fuzzy <search...> [#]`    
-#### Aliases
-`[ list,l,find,search ]`
-#### Permissions
- - `plots.list`    
-##### Other
- - `plots.list.world.<arg>`
- - `plots.list.top`
- - `plots.list.mine`
- - `plots.list.world`
- - `plots.list.done`
- - `plots.list.all`
- - `plots.list.shared`
- - `plots.list.expired`
- - `plots.list.unowned`
- - `plots.list.world." + world`
- - `plots.list.player`
- - `plots.list.forsale`
- - `plots.list.world." + args[0]`
- - `plots.list.unknown`
- - `plots.list.area`
- - `plots.list.fuzzy`
-***
+**Usage:**
+`/plot purge world:<world> area:<area> id:<id> owner:<owner> shared:<shared> unknown:[true|false] clear:[true|false]` 
 
-## [DEBUG](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Debug.java)    
-#### Description
-`Show debug information`
-#### Usage    
-`/plot debug [msg]`    
-#### Aliases
-`[ debug ]`
-#### Permissions
-`plots.admin`    
-***
+**Permissions:**
+- `plots.admin` - Access to the command `/plot purge`
 
-## [SCHEMATIC](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/SchematicCmd.java)    
-#### Description
-`Schematic command`
-#### Usage    
-`/plot schematic <arg...>`    
-#### Aliases
-`[ schematic,sch ]`
-#### Permissions
- - `plots.schematic`    
-##### Other
- - `plots.admin.command.schematic.paste`
- - `plots.admin.command.schematic.save`
- - `plots.schematic.test`
- - `plots.schematic.save`
- - `plots.schematic.paste`
-***
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Purge.java)
 
-## [PLUGIN](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/PluginCmd.java)    
-#### Description
-`Show plugin information`
-#### Usage    
-`/plot plugin`    
-#### Aliases
-`[ plugin,version ]`
-#### Permissions
-`plots.use`    
-***
+## RELOAD
 
-## [PURGE](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Purge.java)    
-#### Description
-`Purge all plots for a world`
-#### Usage    
-`/plot purge world:<world> area:<area> id:<id> owner:<owner> shared:<shared> unknown:[true|false]`    
-#### Aliases
-`[ purge ]`
-#### Permissions
-`plots.admin`    
-***
+Reload translations and world settings
 
-## [RELOAD](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Reload.java)    
-#### Description
-`Reload translations and world settings`
-#### Usage    
-`/plot reload`    
-#### Aliases
-`[ reload ]`
-#### Permissions
-`plots.admin.command.reload`    
-***
+**Usage:**
+`/plot reload`
 
-## [RELIGHT](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Relight.java)    
-#### Description
-`Relight your plot`
-#### Usage    
-`/plot relight`    
-#### Aliases
-`[ relight ]`
-#### Permissions
-`plots.relight`    
-***
+**Aliases:**
+`[ rl ]`
 
-## [MERGE](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Merge.java)    
-#### Description
-`Merge the plot you are standing on, with another plot`
-#### Usage    
- - `/plot merge <all|n|e|s|w> [removeroads]`    
-##### Other    
- - `/plot merge < <arg> | <arg> > [removeroads]`    
-#### Aliases
-`[ merge,m ]`
-#### Permissions
- - `plots.merge`    
-##### Other
- - `plots.merge.<#>`
- - `plots.admin.command.merge`
- - `plots.merge.other`
- - `plots.merge.keeproad`
-***
+**Permissions:**
+`plots.admin.command.reload` - Access to the command `/plot reload`
 
-## [DEBUGPASTE](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/DebugPaste.java)    
-#### Description
-`Upload settings.yml, worlds.yml, your latest.log and Multiverse's worlds.yml (if being used) to https://athion.net/ISPaster/paste`
-#### Usage    
-`/plot debugpaste`    
-#### Aliases
-`[ debugpaste,dp ]`
-#### Permissions
-`plots.debugpaste`    
-***
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Reload.java)
 
-## [UNLINK](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Unlink.java)    
-#### Description
-`Unlink a mega-plot (merged plot)`
-#### Usage    
-`/plot unlink`    
-#### Aliases
-`[ unlink,u,unmerge ]`
-#### Permissions
- - `plots.unlink`    
-##### Other
- - `plots.admin.command.unlink`
-***
+## DATABASE
 
-## [KICK](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Kick.java)    
-#### Description
-`Kick a player from your plot`
-#### Usage    
-`/plot kick <player>`    
-#### Aliases
-`[ kick,k ]`
-#### Permissions
- - `plots.kick`    
-##### Other
- - `plots.admin.command.kick`
-***
+Convert/Backup Storage
 
-## [RATE](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Rate.java)    
-#### Description
-`Rate the plot`
-#### Usage    
-`/plot rate [#|next]`    
-#### Aliases
-`[ rate,rt ]`
-#### Permissions
- - `plots.rate`    
-##### Other
- - `plots.comment`
-***
+**Usage:**
+`/plots database [area] <sqlite | mysql | import>`
 
-## [DEBUGCLAIMTEST](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/DebugClaimTest.java)    
-#### Description
-`If you accidentally delete your database, this command will attempt to restore all plots based on the data from plot signs. Execution time may vary.`
-#### Usage    
-`/plot debugclaimtest`    
-#### Aliases
-`[ debugclaimtest ]`
-#### Permissions
-`plots.debugclaimtest`    
-***
+**Aliases:**
+`[ convert ]`
 
-## [INBOX](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Inbox.java)    
-#### Description
-`Review the comments for a plot`
-#### Usage    
-`/plot inbox [inbox] [delete <index>|clear|page]`    
-#### Aliases
-`[ inbox ]`
-#### Permissions
-`plots.inbox`    
-***
+**Permissions:**
+`plots.database` - Access to the command `/plot database`
 
-## [COMMENT](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Comment.java)    
-#### Description
-`Comment on a plot`
-#### Usage    
-`/plot comment`    
-#### Aliases
-`[ comment,msg ]`
-#### Permissions
-`plots.comment`    
-***
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/blob/v5/Core/src/main/java/com/plotsquared/core/command/DatabaseCommand.java)
 
-## [DATABASE](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Database.java)    
-#### Description
-`Convert/Backup Storage`
-#### Usage    
-`/plots database [area] <sqlite|mysql|import>`    
-#### Aliases
-`[ database,convert ]`
-#### Permissions
-`plots.database`    
-***
+## CONDENSE
 
-## [SWAP](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Swap.java)    
-#### Description
-`Swap two plots`
-#### Usage    
- - `/plot swap <X;Z>`    
-#### Aliases
-`[ swap,switch ]`
-#### Permissions
- - `plots.swap`    
-##### Other
- - `plots.admin`
-***
+Condense a plotworld
 
-## [MUSIC](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Music.java)    
-#### Description
-`Player music in a plot`
-#### Usage    
-`/plot music`    
-#### Aliases
-`[ music ]`
-#### Permissions
-`plots.music`    
-***
+**Usage:**
+`/plot condense <area> <start | stop |info> [radius]`
 
-## [DEBUGROADREGEN](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/DebugRoadRegen.java)    
-#### Description
-`Regenerate all roads based on the road schematic. Insert "plot" to regen it from the plot height, input "height [height]" to regen from a custom height.`
-#### Usage    
-`/plot debugroadregen <plot|height [height]>`    
-#### Aliases
-`[ debugroadregen ]`
-#### Permissions
-`plots.debugroadregen`    
-***
+**Permissions:**
+`plots.admin` - Access to the command `/plot condense`
 
-## [DEBUGEXEC](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/DebugExec.java)    
-#### Description
-`Multi-purpose debug command`
-#### Usage    
- - `/plot debugexec`    
-##### Other    
- - `/plot debugexec remove-flag <flag>`
- - `/plot debugexec allcmd <condition> <command>`
- - `/plot debugexec list-scripts [#]`
- - `/plot debugexec all <condition> <code>`
- - `/plot debugexec addcmd <file>`
- - `/plot debugexec analyze <threshold>`    
-#### Aliases
-`[ debugexec,exec,$ ]`
-#### Permissions
-`plots.admin`    
-***
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Condense.java)
 
-## [SETFLAG](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/FlagCommand.java)    
-#### Description
-`Set plot flags`
-#### Usage    
- - `/plot flag <set|remove|add|list|info> <flag> <value>`    
-##### Other    
- - `/plot flag info <flag>`
- - `/plot flag <set|remove|add|list|info>`
- - `/plot flag add <flag> <values>`
- - `/plot flag list`
- - `/plot flag set <flag> <value>`
- - `/plot flag remove <flag> [values]`    
-#### Aliases
-`[ setflag,f,flag,setf ]`
-#### Permissions
- - `plots.flag`    
-##### Other
- - `plots.set.flag`
- - `plots.flag.remove`
- - `plots.flag.add`
- - `plots.set.flag.other`
- - `plots.set.flag.<arg>`
- - `plots.flag.list`
- - `plots.set.flag." + args[1].toLowerCase`
-***
+## TRIM
 
-## [TARGET](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Target.java)    
-#### Description
-`Target a plot with your compass`
-#### Usage    
-`/plot target <<plot>|nearest>`    
-#### Aliases
-`[ target ]`
-#### Permissions
-`plots.target`    
-***
+Delete unmodified portions of your plotworld
 
-## [DEBUGFIXFLAGS](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/DebugFixFlags.java)    
-#### Description
-`Attempt to fix all flags for a world`
-#### Usage    
-`/plot debugfixflags <world>`    
-#### Aliases
-`[ debugfixflags ]`
-#### Permissions
-`plots.debugfixflags`    
-***
+**Usage:**
+`/plot trim <world> [regenerate]`
 
-## [MOVE](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Move.java)    
-#### Description
-`Move a plot`
-#### Usage    
- - `/plot move <X;Z>`    
-#### Aliases
-`[ move,debugmove ]`
-#### Permissions
- - `plots.move`    
-##### Other
- - `plots.admin`
-***
+**Permissions:**
+`plots.admin` - Access to the command `/plot trim`
 
-## [CONDENSE](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Condense.java)    
-#### Description
-`Condense a plotworld`
-#### Usage    
-`/plot condense`    
-#### Aliases
-`[ condense ]`
-#### Permissions
-`plots.admin`    
-***
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Trim.java)
 
-## [COPY](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Copy.java)    
-#### Description
-`Copy a plot`
-#### Usage    
-`/plot copy <X;Z>`    
-#### Aliases
-`[ copy,copypaste ]`
-#### Permissions
- - `plots.copy`    
-##### Other
- - `plots.admin`
-***
+## CLUSTER
 
-## [CHAT](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Chat.java)    
-#### Description
-`Toggle plot chat on or off`
-#### Usage    
-`/plot chat [on|off]`    
-#### Aliases
-`[ chat ]`
-##### Primary
- - `plots.chat`    
-##### Other
- - `plots.chat.color`
-***
+Manage a plot cluster
 
-## [TRIM](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Trim.java)    
-#### Description
-`Delete unmodified portions of your plotworld`
-##### Comments
-``` java
-Runs the result task with the parameters (viable, nonViable).
-@param world The world
-@param result (viable = .mcr to trim, nonViable = .mcr keep)
-@return
-```
-#### Usage    
-`/plot trim <world> [regenerate]`    
-#### Aliases
-`[ trim ]`
-#### Permissions
-`plots.admin`    
-***
+**Usage:**
 
-## [DONE](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Done.java)    
-#### Description
-`Mark a plot as done`
-#### Usage    
-`/plot done`    
-#### Aliases
-`[ done,submit ]`
-#### Permissions
-##### Primary
- - `plots.done`    
-##### Other
- - `plots.admin.command.done`
-***
+Primary:
+`/plot cluster`
 
-## [CONTINUE](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Continue.java)    
-#### Description
-`Continue a plot that was previously marked as done`
-#### Usage    
-`/plot continue`    
-#### Aliases
-`[ continue ]`
-#### Permissions
- - `plots.continue`    
-##### Other
- - `plots.admin.command.continue`
-***
-
-## [MIDDLE](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Middle.java)    
-#### Description
-`Teleports you to the center of the current plot`
-#### Usage    
-`/plot middle`    
-#### Aliases
-`[ middle,center ]`
-#### Permissions
-`plots.middle`    
-***
-
-## [GRANT](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Grant.java)    
-#### Description
-``
-#### Usage    
-`/plot grant <check|add> [player]`    
-#### Aliases
-`[ grant ]`
-#### Permissions
- - `plots.grant`    
-##### Other
- - `plots.grant." + arg`
- - `plots.grant.<arg>`
-***
-
-## [SETOWNER](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Owner.java)    
-#### Description
-`Set the plot owner`
-#### Usage    
-`/plot setowner <player>`    
-#### Aliases
-`[ setowner,owner,so,seto ]`
-#### Permissions
-##### Primary
- - `plots.set.owner`    
-##### Other
- - `plots.admin.command.setowner`
-***
-
-## [SETDESCRIPTION](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Desc.java)    
-#### Description
-`Set the plot description`
-#### Usage    
-`/plot desc <description>`    
-#### Aliases
-`[ setdescription,desc,setdesc,setd,description ]`
-#### Permissions
-`plots.set.desc`    
-***
-
-## [SETBIOME](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Biome.java)    
-#### Description
-`Set the plot biome`
-#### Usage    
-`/plot biome [biome]`    
-#### Aliases
-`[ setbiome,biome,sb,setb,b ]`
-#### Permissions
-`plots.set.biome`    
-***
-
-## [ALIAS](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Alias.java)    
-#### Description
-`Set the plot name`
-#### Usage    
-`/plot alias set <alias>`    
-`/plot alias remove <alias>`    
-#### Aliases
-`[ setalias,alias,sa,name,rename,setname,seta, nameplot ]`
-#### Permissions
-`plots.alias.set`
-`plots.alias.remove`
-***
-
-## [SETHOME](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/SetHome.java)    
-#### Description
-`Set the plot home`
-#### Usage    
-`/plot sethome [none]`    
-#### Aliases
-`[ sethome,sh,seth ]`
-#### Permissions
-`plots.set.home`    
-***
-
-## [CLUSTER](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Cluster.java)    
-#### Description
-`Manage a plot cluster`
-#### Usage    
- - `/plot cluster`    
-##### Other    
+Secondary:
  - `/plot cluster resize <pos1> <pos2>`
  - `/plot cluster leave [name]`
  - `/plot cluster info [name]`
@@ -926,73 +1148,217 @@ Runs the result task with the parameters (viable, nonViable).
  - `/plot cluster sethome`
  - `/plot cluster helpers <add|remove> <player>`
  - `/plot cluster tp <name>`
- - `/plot cluster kick <player>`    
-#### Aliases
-`[ cluster,clusters ]`
-#### Permissions
- - `plots.cluster`    
-##### Other
- - `plots.cluster.delete.other`
- - `plots.cluster.kick`
- - `plots.cluster.leave`
- - `plots.cluster.helpers`
- - `plots.cluster.create`
- - `plots.cluster.resize`
- - `plots.cluster.invite.other`
- - `plots.cluster.invite`
- - `plots.cluster.tp`
- - `plots.cluster.<#>`
- - `plots.cluster.resize.expand`
- - `plots.cluster.info`
- - `plots.cluster.sethome.other`
- - `plots.cluster.resize.other`
- - `plots.cluster.tp.other`
- - `plots.cluster.kick.other`
- - `plots.cluster.create.other`
- - `plots.cluster.list`
- - `plots.cluster.delete`
- - `plots.cluster.resize.shrink`
- - `plots.cluster.sethome`
-***
+ - `/plot cluster kick <player>`   
 
-## [TOGGLE](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Toggle.java)    
-#### Description
-`Toggle per user settings`
-#### Usage    
-`/plot toggle [worldedit|chat|chatspy|titles|time]`    
-#### Aliases
-`[ toggle,attribute ]`
-#### Permissions
-`plots.use`    
-***
+**Aliases:**
+`[ clusters ]`
 
-## [HELP](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Help.java)    
-#### Description
-`Get this help menu`
-#### Usage    
-`/plot help help [category|#]`    
-#### Aliases
-`[ help,he,? ]`
-#### Permissions
-`plots.use`    
-***
+**Permissions:**
 
-## [CAPS](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Caps.java)    
-#### Description
-`Show plot mob and entity caps`
-#### Usage    
-`/plot caps`    
-#### Permissions
-`plots.caps`    
-***
+Primary:
+`plots.cluster` - Access to the command `/plot cluster` 
 
-## [WEANYWHERE](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/WE_Anywhere.java)    
-#### Description
-`Force bypass of WorldEdit restrictions`
-#### Usage    
-`/plot weanywhere`    
-#### Aliases
-`[ weanywhere,wea ]`
-#### Permissions
-`plots.worldedit.bypass`    
-***
+Secondary:
+ - `plots.cluster.delete.other` - Administrative override to delete other clusters
+ - `plots.cluster.kick` - Access to the command `/plot cluster kick`
+ - `plots.cluster.leave` - Access to the command `/plot cluster leave`
+ - `plots.cluster.helpers` - Access to the command `/plot cluster helpers`
+ - `plots.cluster.create` - Access to the command `/plot cluster create`
+ - `plots.cluster.resize` - Access to the command `/plot cluster resize`
+ - `plots.cluster.invite.other` - Access to the command `/plot cluster invite`
+ - `plots.cluster.invite` - Access to the command `/plot cluster invite`
+ - `plots.cluster.tp` - Access to the command `/plot cluster tp`
+ - `plots.cluster.<#>` - Limit the amount of clusters a player can have
+ - `plots.cluster.resize.expand` - Access to the command `/plot cluster expand`
+ - `plots.cluster.info` - Access to the command `/plot cluster info`
+ - `plots.cluster.sethome.other` - Administrative override to sethome for other clusters
+ - `plots.cluster.resize.other` - Administrative override to resize other clusters
+ - `plots.cluster.tp.other` - Administrative override to teleport to other clusters
+ - `plots.cluster.kick.other` - Administrative override to kick players from other clusters
+ - `plots.cluster.create.other` - Administrative override to create other clusters
+ - `plots.cluster.list` - Access to the command `/plot cluster list`
+ - `plots.cluster.delete` - Access to the command `/plot cluster delete`
+ - `plots.cluster.resize.shrink` - Access to the command `/plot cluster resize shrink`
+ - `plots.cluster.sethome` - Access to the command `/plot cluster sethome`
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Cluster.java)
+
+## WEANYWHERE
+
+Force bypass of WorldEdit restrictions
+
+**Usage:**
+`/plot weanywhere`
+
+**Usage:**
+`[ wea ]`
+
+**Permissions:**
+`plots.worldedit.bypass` - Access to the command `/plot wea`
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/WE_Anywhere.java)
+
+## SWAP 
+
+Swap two plots.
+
+**Usage:**
+`/plot swap <X;Z>`
+
+**Aliases:**
+`[ switch ]`
+
+**Permissions:**
+
+Primary:
+`plots.swap` - Access to the command `/plot swap`
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Swap.java)
+
+# Debug
+
+## DEBUGSAVETEST
+
+This command will force the recreation of all plots in the DB
+
+**Usage:**
+`/plot debugsavetest`
+
+**Permissions:**
+`plots.debugsavetest` - Access to the command `/plot debugsavetest`
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/DebugSaveTest.java)
+
+## DEBUGLOADTEST
+
+This debug command will force the reload of all plots in the DB
+
+**Usage:**
+`/plot debugloadtest`
+
+**Permissions:**
+`plots.debugloadtest` - Access to the command `/plot debugloadtest`
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/DebugLoadTest.java)
+
+## DEBUGALLOWUNSAFE
+
+Allow unsafe actions until toggled off
+
+**Usage:**
+`/plot debugallowunsafe`
+
+**Aliases:**
+`[ debugallowunsafe ]`
+
+**Permissions:**
+`plots.debugallowunsafe` - Access to the command `/plot debugallowunsafe`
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/DebugAllowUnsafe.java)
+
+## DEBUG
+
+Show debug information or all language messages
+
+**Usage:**
+`/plot debug [msg]`
+
+**Permissions:**
+`plots.admin` - Access to the command `/plot debug msg`
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Debug.java)
+
+## RELIGHT
+
+Relight your plot
+
+**Usage:**
+`/plot relight` 
+
+**Permissions:**
+`plots.relight` - Access to the command `/plot relight`
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/Relight.java)
+
+## DEBUGPASTE
+
+Upload settings.yml, worlds.yml, your latest.log and Multiverse's worlds.yml (if being used) to https://athion.net/ISPaster/paste
+
+**Usage:**
+`/plot debugpaste`
+
+**Aliases:**
+`[ dp ]`
+
+**Permissions:**
+`plots.debugpaste` - Access to the command `/plot debugpaste`
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/DebugPaste.java)
+
+## DEBUGCLAIMTEST
+
+If you accidentally delete your database, this command will attempt to restore all plots based on the data from plot signs. Execution time may vary.
+
+**Usage:**
+`/plot debugclaimtest` 
+
+**Permissions:**
+`plots.debugclaimtest` - Access to the command `/plot debugclaimtest`
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/blob/d0b6badf096a8989fe3d2679248496ca2b741fac/Core/src/main/java/com/github/intellectualsites/plotsquared/plot/commands/DebugClaimTest.java)
+
+## DEBUGROADREGEN
+
+Regenerate all roads based on the road schematic. Insert "plot" to regen it from the plot height, input "height [height]" to regen from a custom height.
+
+**Usage:**
+`/plot debugroadregen <plot | region [height]>`
+
+**Permissions:**
+`plots.debugroadregen` - Access to the command `/plot debugroadregen`
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/DebugRoadRegen.java)
+
+## DEBUGEXEC
+
+Multi-purpose debug command
+
+**Usage:**
+
+Primary:
+`/plot debugexec`
+
+Secondary:   
+ - `/plot debugexec remove-flag <flag>`
+ - `/plot debugexec allcmd <condition> <command>`
+ - `/plot debugexec list-scripts [#]`
+ - `/plot debugexec all <condition> <code>`
+ - `/plot debugexec addcmd <file>`
+ - `/plot debugexec analyze <threshold>`
+
+**Aliases:**
+`[ exec, $ ]`
+
+**Permissions:**
+`plots.admin` - Access to the command `/plot debugexec`
+
+**Source Code:** [here](https://github.com/IntellectualSites/PlotSquared/tree/v5/Core/src/main/java/com/plotsquared/core/command/DebugExec.java)
+
+# Other permissions
+
+- `plots.admin.area.sudo` - ???
+- `plots.projectile.unowned` - Shoot projectiles on unowned plots
+- `plots.projectile.other` - Shoot projectiles at other people's plots
+- `plots.admin.interact.blockedcommands` - Access to blocked commands of the `blocked-cmds` flag
+- `plots.admin.update.notify` - Receive update notifications from SpigotMC.
+- `plots.admin.exit.denied` - Administrative override to leave plots with the `deny-exit` flag.
+- `plots.admin.entry.forcefield` - Administrative override to bypass the `forcefield` flag
+- `plots.admin.destroy.unowned` - Administrative override to destroy blocks at unowned plots
+- `plots.admin.build.unowned` - Administrative override to build blocks at unowned plots
+- `plots.admin.destroy.groundlevel` - Administrative override to break the ground level
+- `plots.admin.destroy.other` - Administrative override to destroy blocks at other plots
+- `plots.admin.destroy.road` - Administrative override to destroy blocks at the road
+- `plots.admin.build.road` - Administrative override to place blocks at the road
+- `plots.admin.interact.unowned` - Administrative override to interact at unowned plots
+- `plots.admin.interact.other` - Administrative override to interact with other plots
+- `plots.admin.build.heightlimit` - Administrative override to bypass a custom height limit
