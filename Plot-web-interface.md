@@ -1,3 +1,5 @@
+# Note: This setup is deprecated and scheduled for removal. Version 6 and higher will use [Arkitektonika](https://github.com/IntellectualSites/Arkitektonika) to manage schematics.
+
 ### Setup
 By default PlotSquared comes installed and configured to use the public web interface that we host. Downloads are anonymous, and it requires no setup on your end. 
 
