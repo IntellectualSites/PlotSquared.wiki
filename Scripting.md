@@ -1,3 +1,5 @@
+# Note: Using Javascript in PlotSquared is deprecated and scheduled for removal without replacement. Within the deprecation of the Nashorn scripting engine in Java 11 and the removal in 15, version 6 will no longer make use of scripting via Nashorn.
+
 #### [Developer API](https://github.com/IntellectualSites/PlotSquared/wiki/API-Documentation)
 ### Overview
  - Scripts go in the `PlotSquared/scripts` folder
