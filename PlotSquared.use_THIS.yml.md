@@ -1,5 +1,4 @@
-# Note: This file is deprecated. v6 and higher will use [MiniMessage](https://docs.adventure.kyori.net/minimessage.html) to style translations. Therefore we are using Crowding to manage translations.
-You can help us translating PlotSquared into your language here: https://intellectualsites.crowdin.com/plotsquared
+# Note: This file is deprecated. v6 and higher will use [MiniMessage](https://docs.adventure.kyori.net/minimessage.html) to style translations. Therefore we are using Crowding to manage translations. You can help us translating PlotSquared into your language here: https://intellectualsites.crowdin.com/plotsquared
 
 # PlotSquared Language
 ## The file is located at `/plugins/PlotSquared/translations/PlotSquared.use_THIS.yml`
