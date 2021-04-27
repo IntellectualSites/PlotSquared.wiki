@@ -78,12 +78,12 @@ If you need to access the Bukkit module of PlotSquared, copy the example below.
     <groupId>com.plotsquared</groupId>
     <artifactId>PlotSquared-Bukkit</artifactId>
     <version>5.13.11</version>
-  	<exclusions>
-    	<exclusion>
-    		<artifactId>PlotSquared-Core</artifactId>
-       	<groupId>*</groupId>
-      </exclusion>
-  	</exclusions>
+    <exclusions>
+        <exclusion>
+            <artifactId>PlotSquared-Core</artifactId>
+            <groupId>*</groupId>
+        </exclusion>
+    </exclusions>
 </dependency>
 ```
 
