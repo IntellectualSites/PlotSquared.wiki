@@ -114,8 +114,6 @@ If you have extremely big plots (>200 blocks in width) you should probably disab
 
 # v5.11.1
 
-# PlotSquared v5.11.1
-
 This update focuses a lot on the chunk processor and I have therefore updated its wiki page: <https://wiki.intellectualsites.com/en/plotsquared/optimization/chunk-processor>. This system is quite handy if your server suffers from large tile entity counts, and now it now works properly again.
 
 **Additions**:
@@ -342,7 +340,6 @@ If you are using FAWE, update your FAWE build from here: https://ci.athion.net/j
 - Don't send `notify-enter/leave` messages if vanished players visit a plot. [[PS-103]](https://issues.intellectualsites.com/issue/PS-103)
 
 # v5.13.4
-> # PlotSquared v5.13.4
 
 **Additions**:
 - Added support for 1.16.3
