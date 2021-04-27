@@ -1,7 +1,7 @@
 #### Plot plugin by Citymonstret & Empire92 & MattBDev & dordsor21 & NotMyFault & SirYwell
  - #### [`Discord`](https://discord.gg/intellectualsites) | [`Spigot`](https://www.spigotmc.org/resources/77506)
  - [`Source`](https://github.com/IntellectualSites/PlotSquared/tree/v5) | [`API Documentation`](https://github.com/IntellectualSites/PlotSquared/wiki/API-Documentation) | [`Java Docs`](https://plotsquared.com/docs/)
- - #### [`Report an Issue & Suggest a Feature`](https://github.com/IntellectualSites/PlotSquared/issues/new/choose)
+ - #### [`Report an Issue or Suggest a Feature`](https://github.com/IntellectualSites/PlotSquared/issues/new/choose)
 
 ***
 
