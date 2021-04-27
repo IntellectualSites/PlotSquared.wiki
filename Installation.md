@@ -3,7 +3,7 @@
 - [Download the plugin](https://www.spigotmc.org/resources/plotsquared-v5.77506/)
 - Put "PlotSquared-Bukkit-5.x.jar" into your `plugins` folder
 - If you don't have it installed already, [WorldEdit 7.1 or higher](https://dev.bukkit.org/projects/worldedit/files) or FAWE is required.
-- If you are updating from a previous major release, such as v3 or v4, read [this](https://wiki.intellectualsites.com/en/plotsquared/migrating-from-an-older-plotsquared-version) page first.
+- If you are updating from a previous major release, such as v3 or v4, read [this](https://github.com/IntellectualSites/PlotSquared/wiki/Migrating-from-an-older-major-release) page first.
 - Reboot the server and PlotSquared will generate all necessary files.
 
 > **Note:** We do not provide support for issues arising from the use of "AsyncWorldEdit", please consult the plugin author if you encounter issues with AWE.
