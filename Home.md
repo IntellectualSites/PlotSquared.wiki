@@ -1,10 +1,7 @@
-# Checkout our new wiki: https://wiki.intellectualsites.com/en/plotsquared/home    
-
-#### Plot plugin by Citymonstret & Empire92 & MBon29 & dordsor21 & NotMyFault
- - #### [`Discord`](https://discord.gg/KxkjDVg) | [`Spigot Forums`](https://www.spigotmc.org/threads/plotsquared.29970/)
- - [`Source`](https://github.com/IntellectualSites/PlotSquared/tree/v5) | [`API Documentation`](https://github.com/IntellectualSites/PlotSquared/wiki/API-Documentation) | [`Java Docs`](https://ci.athion.net/job/PlotSquared-v5-Releases/javadoc/)
- - #### [`Report an Issue`](https://github.com/IntellectualSites/PlotSquared/issues/new/choose)
- - #### [`Suggest a Feature`](https://github.com/IntellectualSites/PlotSquaredSuggestions/issues/new/choose)
+#### Plot plugin by Citymonstret & Empire92 & MattBDev & dordsor21 & NotMyFault & SirYwell
+ - #### [`Discord`](https://discord.gg/intellectualsites) | [`Spigot`](https://www.spigotmc.org/resources/77506)
+ - [`Source`](https://github.com/IntellectualSites/PlotSquared/tree/v5) | [`API Documentation`](https://github.com/IntellectualSites/PlotSquared/wiki/API-Documentation) | [`Java Docs`](https://plotsquared.com/docs/)
+ - #### [`Report an Issue & Suggest a Feature`](https://github.com/IntellectualSites/PlotSquared/issues/new/choose)
 
 ***
 
@@ -14,7 +11,7 @@
  - #### [`Commands and Permissions`](https://github.com/IntellectualSites/PlotSquared/wiki/Commands)  
  - #### [`Administrative Permissions`](https://github.com/IntellectualSites/PlotSquared/wiki/Bypass-Permissions)  
 ###### Further installation
- - [Road schematics](https://github.com/IntellectualCrafters/PlotSquared/wiki/Installation#adding-road-schematics)  
+ - [Road schematics](https://github.com/IntellectualSites/PlotSquared/wiki/Installation#adding-road-schematics)  
  - [settings.yml](https://github.com/IntellectualSites/PlotSquared/wiki/settings.yml)    
  - [commands.yml](https://github.com/IntellectualSites/PlotSquared/wiki/commands.yml)    
  - [worlds.yml](https://github.com/IntellectualSites/PlotSquared/wiki/worlds.yml)    
@@ -28,15 +25,15 @@
  - [Block Buckets](https://github.com/IntellectualSites/PlotSquared/wiki/BlockBucket)    
  - [Placeholders](https://github.com/IntellectualSites/PlotSquared/wiki/Placeholders) 
 ###### World optimization
- - [Border](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction#world-border)  
- - [Trim](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction#world-trim-intensive)  
- - [ChunkProcessor](https://github.com/IntellectualCrafters/PlotSquared/wiki/Chunk-processor)    
+ - [Border](https://github.com/IntellectualSites/PlotSquared/wiki/World-reduction#world-border)  
+ - [Trim](https://github.com/IntellectualSites/PlotSquared/wiki/World-reduction#world-trim-intensive)  
+ - [ChunkProcessor](https://github.com/IntellectualSites/PlotSquared/wiki/Chunk-processor)    
  - [Fast Async WorldEdit](https://github.com/IntellectualSites/PlotSquared/wiki/WorldEdit-processing)    
  - [Plot analysis](https://github.com/IntellectualSites/PlotSquared/wiki/Plot-analysis)    
 ###### Schematics
- - [generation](https://github.com/IntellectualCrafters/PlotSquared/wiki/Schematic-Generation)
+ - [generation](https://github.com/IntellectualSites/PlotSquared/wiki/Schematic-Generation)
  - [on Claim](https://github.com/IntellectualSites/PlotSquared/wiki/Schematic-on-Claim)  
- - [exporting](https://github.com/IntellectualCrafters/PlotSquared/wiki/Usage:-Schematic-export)  
+ - [exporting](https://github.com/IntellectualSites/PlotSquared/wiki/Usage:-Schematic-export)  
 ###### Plot 
  - [Tiers](https://github.com/IntellectualSites/PlotSquared/wiki/Plot-Rank-Tiers)  
  - [Flags](https://github.com/IntellectualSites/PlotSquared/wiki/Plot-flags)  
