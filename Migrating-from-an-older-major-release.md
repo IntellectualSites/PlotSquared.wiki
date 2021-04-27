@@ -37,4 +37,5 @@ You may need to revisit `/plugins/PlotSquared/settings/worlds.yml` and perform m
 2. Get the latest PlotSquared v5 from https://www.spigotmc.org/resources/plotsquared-v5.77506/
 2.1 Replace PlotSquared v4 with v5 and launch the server. Same procedure here, check your log and ensure no warnings or errors occur.
 You may need to revisit `/plugins/PlotSquared/settings/worlds.yml` and perform material updates yourself. Versions prior to v5 weren't very smart in that aspect. Click [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) for an up to date list of valid material names.
+2.2 Visit https://github.com/IntellectualSites/PlotSquared/wiki/Updating-from-1.12-to-1.13- for further instructions.
 3. That's it. The conversion is done.
