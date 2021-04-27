@@ -1,6 +1,5 @@
-## Admin bypass permissions
-### Event bypass
-### Bypass destroy and build needs "plots.admin.interact.other" to function.    
+# Event bypass
+> **Warn:** Bypass destroy and build needs "plots.admin.interact.other" to function.
 
  - plots.admin.build.road
  - plots.admin.build.unowned
@@ -24,7 +23,7 @@
  - plots.admin.entry.denied
  - plots.admin.chat.bypass
 
-### Command bypass
+# Command bypass
  - plots.admin.command.schematic
  - plots.admin.command.schematic.paste
  - plots.admin.command.schematic.save
@@ -53,11 +52,13 @@
  - plots.admin.command.remove
  - plots.admin.command.blocked-cmds.shared
  - plots.admin.command.blocked-cmds.other
+ - plots.admin.alias.remove
+ - plots.admin.alias.set
 
-### Flag bypass
+# Flag bypass
  - plots.flag.notify-leave.bypass
  - plots.flag.notify-enter.bypass
  - plots.gamemode.bypass
 
-### Misc bypasses
+# Misc bypass
  - plots.teleport.delay.bypass
