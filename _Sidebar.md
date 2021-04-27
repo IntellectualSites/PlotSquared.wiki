@@ -1,11 +1,10 @@
 #### [Home](https://github.com/IntellectualCrafters/PlotSquared/wiki)
-#### [API documentation](https://github.com/IntellectualSites/PlotSquared/wiki/API-Documentation)
-- [Scripting](https://github.com/IntellectualSites/PlotSquared/wiki/Scripting) 
 #### Installation
 - [Installation](https://github.com/IntellectualSites/PlotSquared/wiki/Installation)  
-###### World Creation
-- [Updating to 1.13](https://github.com/IntellectualSites/PlotSquared/wiki/Updating-from-1.12-to-1.13-)    
-- [Standard Creation](https://github.com/IntellectualSites/PlotSquared/wiki/Installation)  
+- [Updating from an older major release](https://github.com/IntellectualSites/PlotSquared/wiki/Migrating-from-an-older-major-release)   
+#### [API documentation](https://github.com/IntellectualSites/PlotSquared/wiki/API-Documentation)
+- [Flag API](https://github.com/IntellectualSites/PlotSquared/wiki/API-Flag)    
+- [Scripting [Deprecated]](https://github.com/IntellectualSites/PlotSquared/wiki/Scripting) 
 ###### Further installation
 - [Road schematics](https://github.com/IntellectualSites/PlotSquared/wiki/Installation#adding-road-schematics)  
 - [settings.yml](https://github.com/IntellectualSites/PlotSquared/wiki/settings.yml)    
@@ -37,4 +36,4 @@
 - [exporting](https://github.com/IntellectualSites/PlotSquared/wiki/Usage:-Schematic-export)  
 ###### Plot 
 - [Tiers](https://github.com/IntellectualSites/PlotSquared/wiki/Plot-Rank-Tiers)  
-- [Flags](https://github.com/IntellectualSites/PlotSquared/wiki/Plot-flags) / [Flag API](https://github.com/IntellectualSites/PlotSquared/wiki/API-Flag)
+- [Flags](https://github.com/IntellectualSites/PlotSquared/wiki/Plot-flags)
