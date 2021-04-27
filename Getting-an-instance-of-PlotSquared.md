@@ -2,12 +2,12 @@
 import org.bukkit.Bukkit;
 import org.bukkit.plugin.java.JavaPlugin;
 
-public class Main extends JavaPlugin {
-    public static Main THIS;
+public class MyPlotPlugin extends JavaPlugin {
+    public static MyPlotPlugin THIS;
 
     @Override
     public void onEnable() {
-        Main.THIS = this;
+        MyPlotPlugin.THIS = this;
         if (Bukkit.getPluginManager().getPlugin("PlotSquared") != null) {
         // Do something
        }
