@@ -1,3 +1,5 @@
+# Note: This file is deprecated and scheduled for removal without replacement. We are currently looking into a more modern way to control commands.
+
 ## Located in: `/plugins/PlotSquared/config/commands.yml`
 
 The commands.yml file offers configuration for each command (aliases, description and usage messages).
