@@ -37,3 +37,5 @@
 ###### Plot 
 - [Tiers](https://github.com/IntellectualSites/PlotSquared/wiki/Plot-Rank-Tiers)  
 - [Flags](https://github.com/IntellectualSites/PlotSquared/wiki/Plot-flags)
+###### Other
+- [Changelog](https://github.com/IntellectualSites/PlotSquared/wiki/Changelog)
