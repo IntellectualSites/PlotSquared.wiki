@@ -1,5 +1,4 @@
-# Please note: This file is deprecated and scheduled for removal without replacement.   
-# PlotSquared version 6 and higher will make use of [MiniMessage](https://docs.adventure.kyori.net/minimessage.html) for styling.
+# Please note: This file is deprecated and scheduled for removal without replacement. PlotSquared version 6 and higher will make use of [MiniMessage](https://docs.adventure.kyori.net/minimessage.html) for styling.
 
 This file is located at `/plugins/PlotSquared/translations/style.yml`
 
