@@ -1,13 +1,16 @@
-# Contents    
-## Permission packs are pre selected, bundled permissions helping server managers to assign a package rather 30+ unique nodes.
+# Overview
 
-### [Basic Permission Pack](https://github.com/IntellectualSites/PlotSquared/wiki/Permission-Packs#plotspermpackbasic)    
-### [Basic Flag Pack](https://github.com/IntellectualSites/PlotSquared/wiki/Permission-Packs#plotspermpackbasicflags)    
-### [Basic Inbox Pack](https://github.com/IntellectualSites/PlotSquared/wiki/Permission-Packs#plotspermpackbasicinbox)
+Permission packs are pre selected, bundled permissions helping server managers to assign a package rather 30+ unique nodes.
 
+- [Basic Permission Pack](#plotspermpackbasic): `plots.permpack.basic`
+- [Basic Flag Pack](#plotspermpackbasicflags): `plots.permpack.basicflags`
+- [Basic Inbox Pack](#plotspermpackbasicinbox): `plots.permpack.basicinbox`
+
+
+# Included Permissions
 ## plots.permpack.basic
   - plots.use
-  - plots.info
+  - plots&#46;info
   - plots.claim
   - plots.auto
   - plots.home
@@ -29,7 +32,7 @@
   - plots.flag.add
   - plots.flag.remove
   - plots.flag.list
-  - plots.flag.info
+  - plots.flag&#46;info
   - plots.flag
   - plots.buy
   - plots.chat
@@ -63,7 +66,7 @@
   - plots.flag.add
   - plots.flag.remove
   - plots.flag.list
-  - plots.flag.info
+  - plots.flag&#46;info
   - plots.set.flag.titles.*
   - plots.set.flag.greeting.*
   - plots.set.flag.farewell.*
