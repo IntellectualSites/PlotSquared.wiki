@@ -2,8 +2,6 @@
 PlotSquared works with the following tiers of memberships to define here permission.
 
 > **Note:** All exactly permissions are dependend on the player-group / player-permissions, default flags and the plot-flags.
-{.is-warning}
-
 
 # Tiers
 
