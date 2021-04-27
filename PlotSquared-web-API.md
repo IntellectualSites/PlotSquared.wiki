@@ -1,3 +1,5 @@
+# Note: This setup is deprecated and scheduled for removal. Version 6 and higher will use [Arkitektonika](https://github.com/IntellectualSites/Arkitektonika) to manage schematics.
+
 |Contents|  
 |--------|
 |[worlds](https://github.com/IntellectualCrafters/PlotSquared/wiki/PlotSquared-web-API#worlds)|
