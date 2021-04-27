@@ -84,8 +84,6 @@ Other:
 
 # v5.10.5
 
-# PlotSquared v5.10.5
-
 * Fix errors during plot analysis
 * Correctly display grants used and grants remaining
 * Fix grants when using /plot auto
