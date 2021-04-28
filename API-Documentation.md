@@ -101,7 +101,6 @@ If you need to access the Bukkit module of PlotSquared, copy the example below.
 - [Event API](/plotsquared/developer/events)
 
 > **Tip:** If you have made a tutorial, or an addon for PlotSquared, and want us to link it here, please create an issue. We'd really appreciate it!
-{.is-success}
 
 # Terminology
 
