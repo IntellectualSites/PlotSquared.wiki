@@ -98,7 +98,7 @@ If you need to access the Bukkit module of PlotSquared, copy the example below.
 
 # Tutorials
 - [Flag API](https://github.com/IntellectualSites/PlotSquared/wiki/API-Flag)
-- [Event API](/plotsquared/developer/events)
+- [Event API](https://github.com/IntellectualSites/PlotSquared/wiki/Events)
 
 > **Tip:** If you have made a tutorial, or an addon for PlotSquared, and want us to link it here, please create an issue. We'd really appreciate it!
 
