@@ -1,4 +1,4 @@
-#### [Home](https://github.com/IntellectualCrafters/PlotSquared/wiki)
+#### [Home](https://github.com/IntellectualSites/PlotSquared/wiki)
 #### Installation
 - [Installation](https://github.com/IntellectualSites/PlotSquared/wiki/Installation)  
 - [Updating from an older major release](https://github.com/IntellectualSites/PlotSquared/wiki/Migrating-from-an-older-major-release)   
@@ -23,13 +23,13 @@
 - [Block Buckets](https://github.com/IntellectualSites/PlotSquared/wiki/BlockBucket)    
 - [Placeholders](https://github.com/IntellectualSites/PlotSquared/wiki/Placeholders)
 ###### World optimization
-- [Condensation](https://github.com/IntellectualCrafters/PlotSquared/wiki/World-reduction#plot-condensation-added-in-275-intensive)  
+- [Condensation](https://github.com/IntellectualSites/PlotSquared/wiki/World-reduction#plot-condensation-added-in-275-intensive)  
 - [Trim](https://github.com/IntellectualSites/PlotSquared/wiki/World-reduction#world-trim-intensive)  
 - [ChunkProcessor](https://github.com/IntellectualSites/PlotSquared/wiki/Chunk-processor)    
 - [Fast Async WorldEdit](https://github.com/IntellectualSites/PlotSquared/wiki/WorldEdit-processing)    
 - [Plot analysis](https://github.com/IntellectualSites/PlotSquared/wiki/Plot-analysis)    
 ###### World types
-- [Augmented](https://github.com/IntellectualCrafters/PlotSquared/wiki/TerrainControl)    
+- [Augmented](https://github.com/IntellectualSites/PlotSquared/wiki/TerrainControl)    
 - [Augmented-Partial](https://github.com/IntellectualSites/PlotSquared/wiki/Augmented-Plot-Worlds)  
 ###### Schematics
 - [generation](https://github.com/IntellectualSites/PlotSquared/wiki/Schematic-Generation) / [on Claim](https://github.com/IntellectualSites/PlotSquared/wiki/Schematic-on-Claim)  
