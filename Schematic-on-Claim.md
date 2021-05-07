@@ -8,7 +8,7 @@ Now you have a working schematic file. To have it paste on claim you'll need to 
 ```YAML
 # The following is a slice from the plotworld settings, change this for each plotworld
 schematic:
-    # File name (without .schematic)
+    # File name (without .schem)
         file:
            - "<schematic name>"
         # If you want it on claim
