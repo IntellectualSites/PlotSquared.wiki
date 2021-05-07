@@ -12,7 +12,7 @@ schematic:
         file:
            - "<schematic name>"
         # If you want it on claim
-        on_claim: true`
+        on_claim: true
 ```
 and in `settings.yml`, add/update the following:
 ```yaml
