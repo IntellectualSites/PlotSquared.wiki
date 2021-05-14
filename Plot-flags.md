@@ -173,7 +173,8 @@ snowball spectral_arrow shulker_bullet potion trident
 | farewell | Message sent to players when leaving the plot. Supports '&' color codes. | Empty |
 | leaf-decay | Set to `false` to prevent leaves from decaying. | True |
 | no-portals | Prevents players from creating portals of any kind. | False |
-| deny-portal-travel | Prevents players from travelling across dimensions by using portals. | False |    
+| deny-portal-travel | Prevents players from travelling across dimensions by using portals. | False |
+| lectern-read-book | Prevents players taking books from lecterns. Note: This requires the `use` with the input `lectern` | False |    
 
 ## Miscellaneous
 | Name | Description | Default Value 
