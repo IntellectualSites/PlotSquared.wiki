@@ -172,8 +172,8 @@ snowball spectral_arrow shulker_bullet potion trident
 | greeting | Message sent to players on plot entry. Supports '&' color codes. | Empty |
 | farewell | Message sent to players when leaving the plot. Supports '&' color codes. | Empty |
 | leaf-decay | Set to `false` to prevent leaves from decaying. | True |
-
-
+| no-portals | Prevents players from creating portals of any kind. | False |
+| deny-portal-travel | Prevents players from travelling across dimensions by using portals. | False |    
 
 ## Miscellaneous
 | Name | Description | Default Value 
