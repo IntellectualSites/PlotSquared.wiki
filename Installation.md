@@ -1,6 +1,6 @@
 # Initial Setup
 
-- [Download the plugin](https://www.spigotmc.org/resources/plotsquared-v5.77506/)
+- [Download the plugin](https://www.spigotmc.org/resources/77506/)
 - Put "PlotSquared-Bukkit-5.x.jar" into your `plugins` folder
 - If you don't have it installed already, [WorldEdit 7.1 or higher](https://dev.bukkit.org/projects/worldedit/files) or FAWE is required.
 - If you are updating from a previous major release, such as v3 or v4, read [this](https://github.com/IntellectualSites/PlotSquared/wiki/Migrating-from-an-older-major-release) page first.
@@ -30,9 +30,9 @@ If you don't have a MySQL database, storage will be automatically set to "SQLite
 - Navigate to `/plugins/PlotSquared/config/storage.yml`
 - Configure the settings for your MySQL database.
 
-# Step 2. Creating A New Plotworld
+# Step 2. Plot Setup    
 
-You can now create the plotworld.
+You can now create the plotworld or setup single plots in an existing world. To do the latter, head over [here](https://github.com/IntellectualSites/PlotSquared/wiki/Single-Plot-Area).
 
 ## Setup for a default world
 If you don't need a vanilla world you can set up the **default world as a plotworld**.
