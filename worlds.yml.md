@@ -34,6 +34,8 @@ worlds:
       auto_merge: false
       # Whether or not signs should be created at the corner of a plot
       create_signs: true
+      # The material to use for the plot signs.
+      sign_material: OAK_WALL_SIGN
     # Configure the wall
     wall:
       # Uses the block bucket format:
