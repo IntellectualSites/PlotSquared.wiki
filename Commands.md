@@ -2,7 +2,7 @@
 
 All commands beginn with `/plot`.
 
-As alternativ or short-command you can use the following aliases:
+As alternative or short-command you can use the following aliases:
 `plots, p, plotsquared, p2, ps, 2, plotme`
 
 # Command Overview
@@ -10,17 +10,17 @@ As alternativ or short-command you can use the following aliases:
 PlotSquared have an amount of commands for different uses. At here you find the complete command list with her syntax and permissions.
 
 command-categories:
- - [Basics](plotsquared/commands-and-permissions#basics)
- - [Info](plotsquared/commands-and-permissions#info)
- - [Teleport](plotsquared/commands-and-permissions#teleport)
- - [Chat](plotsquared/commands-and-permissions#chat)
- - [Claiming](plotsquared/commands-and-permissions#claiming)
- - [Settings](plotsquared/commands-and-permissions#settings)
- - [Schematic](plotsquared/commands-and-permissions#schematic)
- - [Rating](plotsquared/commands-and-permissions#rating)
- - [Administration](plotsquared/commands-and-permissions#administration)
- - [Debug](plotsquared/commands-and-permissions#debug)
- - [Other permissions](plotsquared/commands-and-permissions#other-permissions)
+ - [Basics](plotsquared/wiki/commands#basics)
+ - [Info](plotsquared/wiki/commands#info)
+ - [Teleport](plotsquared/wiki/commands#teleport)
+ - [Chat](plotsquared/wiki/commands#chat)
+ - [Claiming](plotsquared/wiki/commands#claiming)
+ - [Settings](plotsquared/wiki/commands#settings)
+ - [Schematic](plotsquared/wiki/commands#schematic)
+ - [Rating](plotsquared/wiki/commands#rating)
+ - [Administration](plotsquared/wiki/commands#administration)
+ - [Debug](plotsquared/wiki/commands#debug)
+ - [Other permissions](plotsquared/wiki/commands#other-permissions)
 
 > **Info:** If a command or permission contains the `Secondary` description, it means that a command supports several sub-commands or has several purposes. Furthermore, permissions with `.admin` contain administrative overrides.
 {.is-info}
