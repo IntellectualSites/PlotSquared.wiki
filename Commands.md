@@ -10,17 +10,17 @@ As alternative or short-command you can use the following aliases:
 PlotSquared have an amount of commands for different uses. At here you find the complete command list with her syntax and permissions.
 
 command-categories:
- - [Basics](plotsquared/wiki/commands#basics)
- - [Info](plotsquared/wiki/commands#info)
- - [Teleport](plotsquared/wiki/commands#teleport)
- - [Chat](plotsquared/wiki/commands#chat)
- - [Claiming](plotsquared/wiki/commands#claiming)
- - [Settings](plotsquared/wiki/commands#settings)
- - [Schematic](plotsquared/wiki/commands#schematic)
- - [Rating](plotsquared/wiki/commands#rating)
- - [Administration](plotsquared/wiki/commands#administration)
- - [Debug](plotsquared/wiki/commands#debug)
- - [Other permissions](plotsquared/wiki/commands#other-permissions)
+ - [Basics](PlotSquared/wiki/Commands#basics)
+ - [Info](PlotSquared/wiki/Commands#info)
+ - [Teleport](PlotSquared/wiki/Commands#teleport)
+ - [Chat](PlotSquared/Commands#chat)
+ - [Claiming](PlotSquared/Commands#claiming)
+ - [Settings](PlotSquared/Commands#settings)
+ - [Schematic](PlotSquared/Commands#schematic)
+ - [Rating](PlotSquared/Commands#rating)
+ - [Administration](PlotSquared/Commands#administration)
+ - [Debug](PlotSquared/Commands#debug)
+ - [Other permissions](PlotSquared/Commands#other-permissions)
 
 > **Info:** If a command or permission contains the `Secondary` description, it means that a command supports several sub-commands or has several purposes. Furthermore, permissions with `.admin` contain administrative overrides.
 {.is-info}
