@@ -2,6 +2,7 @@ A plot flag is any property that can be assigned to a plot, that will alter its 
 
 To create a new flag, simply extend PlotFlag, or one of the default types:
 - BlockTypeListFlag: Holds WorldEdit BlockTypes
+- BlockTypeWrapper
 - BooleanFlag
 - DoubleFlag
 - IntegerFlag
@@ -19,33 +20,29 @@ Each flag contains one immutable value. The type of this value is supplied as a 
 parameter to the PlotFlag class, like such:
 
 ```java
-import com.github.intellectualsites.plotsquared.plot.flags.FlagParseException;
-import com.github.intellectualsites.plotsquared.plot.flags.PlotFlag;
+import com.plotsquared.core.plot.flag.FlagParseException;
+import com.plotsquared.core.plot.flag.PlotFlag;
 
 public class YourFlag extends PlotFlag<YourValueType, YourFlag> {
 ...
 }
 ```
 
-The flag may implement `com.github.intellectualsites.plotsquared.plot.flags.InternalFlag`, in which case the flag won't be visible to the user. This allows you to store information that is associated with the plot, using the flag framework.
+The flag may implement `com.plotsquared.core.plot.flag.InternalFlag`, in which case the flag won't be visible to the user. This allows you to store information that is associated with the plot, using the flag framework.
 
 The PlotFlag constructor requires three parameters:
 - The (non-null) immutable flag value
 - A flag category
 - A flag description
 
-The category and description should be a Caption `com.github.intellectualsites.plotsquared.plot.config.Caption`.
-An instance of Caption can be created by using `com.github.intellectualsites.plotsquared.plot.config.StaticCaption`,
-or by using an existing value in the enum `com.github.intellectualsites.plotsquared.plot.config.Captions`.
-
-It is preferred if one of the values prefixed with `FLAG_CATEGORY_` in the Captions enum is used as the flag
-category, although this is not a requirement. 
+The category and description should be a TranslatableCaption `com.plotsquared.core.configuration.caption.TranslatableCaption`.
+An instance of Caption can be created by using `com.plotsquared.core.configuration.caption.StaticCaption`.
 
 Your flag constructor should look something like this:
 
 ```java
 public YourFlag(final YourValueType value) {
-  super(value, Captions.SOME_CATEGORY, Captions.SOME_DESCRIPTION);
+  super(value, TranslatableCaption.of("flags.your_flag"), TranslatableCaption.of("flags.your_description"));
 }
 ```
 
@@ -66,10 +63,10 @@ public YourFlag parse(@NotNull final String input) throws FlagParseException {
     YourValueType type = convertSomehow(input);
     return flagOf(type);
   }
-  throw new FlagParseException(this, input, someCaption);
+  throw new FlagParseException(this, input, TranslatableCaption.of("flags.caption_message"));
 }
 ```
-The caption is created in the same way as for the constructor. There are some pre-made error captions in the Captions enum, prefixed with `FLAG_ERROR_`. The FlagParseException takes in further parameters that will replace the placeholder values in the caption (`%s`), if needed.  
+The caption is created in the same way as for the constructor. There are some pre-made error captions in the message_en.json file, prefixed with `lags.flag_error_`. The FlagParseException takes in further parameters that will replace the placeholder values in the caption (`<{value}>`), if needed.  
 
 This method should **NEVER** return null. If the value cannot be parsed, thrown an exception.
 
@@ -85,8 +82,8 @@ All flags must be registered in the `GlobalFlagContainer`, or else they will not
 Each flag will be applied to every plot, so it is necessary to pick appropriate default flag values.
 
 To register a flag, use:
-`com.github.intellectualsites.plotsquared.plot.flags.GlobalFlagContainer().getInstance().addFlag(flagInstance)`
+`com.plotsquared.plot.flags.GlobalFlagContainer().getInstance().addFlag(flagInstance)`
 
 # Adding a flag to a plot
 
-To add a flag to a plot, use `plot.setFlag(flagInstance)`. If you need a new flag instance, and only have the flag type, it is possible to add a flag using `plot.setFlag(GlobalFlagContainer.getInstance().getFlag(flagInstance).createFlagInstance(flagValue))`
+To add a flag to a plot, use `plot.setFlag(flagInstance)`. If you need a new flag instance, and only have the flag type, it is possible to add a flag using `plot.addFlag(GlobalFlagContainer.getInstance().getFlag(flagInstance).createFlagInstance(flagValue))`
