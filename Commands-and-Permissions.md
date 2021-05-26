@@ -1,4 +1,4 @@
-**Ben jij opzoek naar kwaliteit server hosting en meer?**
+**Looking for quality game hosting and more?**
 
 **We offer:**
 * Amazing Customer Support
